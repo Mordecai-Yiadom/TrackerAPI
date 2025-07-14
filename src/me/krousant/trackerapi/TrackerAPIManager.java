@@ -8,12 +8,18 @@ public class TrackerAPIManager implements Serializable
 {
     private static final LinkedList<TrackerAPI> API_INSTANCES = new LinkedList<>();;
     private static final int DEFAULT_INSTANCE_ID_LENGTH = 10;
+
     public static TrackerAPI createInstance(TrackerAPISettings settings, TrackerAPICompassManager compassManager)
     {
         if(settings == null) throw new NullPointerException("TrackerAPISettings cannot be null.");
         TrackerAPI apiInstance = new TrackerAPI(settings, compassManager);
         API_INSTANCES.add(apiInstance);
         return apiInstance;
+    }
+
+    public static TrackerAPI createInstance(TrackerAPISettings settings)
+    {
+        return createInstance(settings, null);
     }
 
     public static boolean destroyInstance(TrackerAPI apiInstance)

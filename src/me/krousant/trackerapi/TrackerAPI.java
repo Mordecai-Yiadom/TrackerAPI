@@ -48,6 +48,11 @@ public class TrackerAPI implements TrackerAPISettingsChangeListener, Serializabl
         registerDefaultExecutors();
     }
 
+    protected TrackerAPI(TrackerAPISettings settings)
+    {
+        this(settings, null);
+    }
+
     public TrackerAPISettings settings() {return settings;}
     public String id() {return ID;}
     public TrackerAPICompassManager compassManager() {return compassManager;}

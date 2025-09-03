@@ -1,6 +1,6 @@
 main: me.krousant.trackerapi.TrackerAPIPlugin
 name: TrackerAPI
-version: '1.0'
+version: '0.1.0'
 description: For plugin usage
 load: POSTWORLD
 api-version: '1.16'
